@@ -1,0 +1,36 @@
+{
+    "name": "xai/laravel-secure-crypt",
+    "description": "A secure encryption/decryption library for Laravel and PHP using AES-256-CBC, PBKDF2, and HMAC-SHA256.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Mohamed Sheeraz",
+            "email": "mohamed.sheeraz@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^7.4|^8.0",
+        "ext-openssl": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "LaravelSecureCrypt\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "LaravelSecureCrypt\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "LaravelSecureCrypt\\Providers\\SecureCryptServiceProvider"
+            ]
+        }
+    }
+}
